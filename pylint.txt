@@ -1,0 +1,88 @@
+************* Module app.database
+app/database.py:32:4: W0107: Unnecessary pass statement (unnecessary-pass)
+app/database.py:30:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+************* Module app.main
+app/main.py:18:0: W0611: Unused models imported from app (unused-import)
+************* Module app.routers.costs
+app/routers/costs.py:30:8: W0707: Consider explicitly re-raising using 'except IntegrityError as exc' and 'raise HTTPException(status.HTTP_400_BAD_REQUEST, f'Для артикула {payload.vendor_code} себестоимость уже задана. Используй PUT.') from exc' (raise-missing-from)
+app/routers/costs.py:48:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/costs.py:78:0: R1711: Useless return at end of function or method (useless-return)
+************* Module app.routers.reports
+app/routers/reports.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+app/routers/reports.py:21:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/reports.py:48:8: W0707: Consider explicitly re-raising using 'except IntegrityError as exc' and 'raise HTTPException(status.HTTP_400_BAD_REQUEST, 'Отчёт за этот период уже существует. Удали его, чтобы перезагрузить.') from exc' (raise-missing-from)
+app/routers/reports.py:82:8: W0707: Consider explicitly re-raising using 'raise HTTPException(status.HTTP_502_BAD_GATEWAY, f'WB API: {e}') from e' (raise-missing-from)
+app/routers/reports.py:88:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/reports.py:101:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/reports.py:113:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/reports.py:113:0: R1711: Useless return at end of function or method (useless-return)
+app/routers/reports.py:127:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/reports.py:127:0: R0913: Too many arguments (6/5) (too-many-arguments)
+app/routers/reports.py:127:0: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+app/routers/reports.py:9:0: W0611: Unused ReportRowOut imported from app.schemas.report (unused-import)
+************* Module app.routers.analytics
+app/routers/analytics.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module app.auth.deps
+app/auth/deps.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/deps.py:32:8: W0707: Consider explicitly re-raising using 'except Exception as exc' and 'raise creds_exc from exc' (raise-missing-from)
+************* Module app.auth.security
+app/auth/security.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/auth/security.py:26:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.models.user
+app/models/user.py:15:0: C0115: Missing class docstring (missing-class-docstring)
+app/models/user.py:32:74: E1102: func.now is not callable (not-callable)
+app/models/user.py:15:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+************* Module app.models.report_row
+app/models/report_row.py:9:0: C0115: Missing class docstring (missing-class-docstring)
+app/models/report_row.py:9:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+************* Module app.models.cost
+app/models/cost.py:11:0: C0115: Missing class docstring (missing-class-docstring)
+app/models/cost.py:23:33: E1102: func.now is not callable (not-callable)
+app/models/cost.py:23:54: E1102: func.now is not callable (not-callable)
+app/models/cost.py:11:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+************* Module app.models.report
+app/models/report.py:15:0: C0115: Missing class docstring (missing-class-docstring)
+app/models/report.py:44:74: E1102: func.now is not callable (not-callable)
+app/models/report.py:15:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+************* Module app.schemas.user
+app/schemas/user.py:6:0: W0611: Unused Optional imported from typing (unused-import)
+************* Module app.schemas.analytics
+app/schemas/analytics.py:8:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module app.services.metrics
+app/services/metrics.py:106:0: C0301: Line too long (121/100) (line-too-long)
+app/services/metrics.py:107:0: C0301: Line too long (125/100) (line-too-long)
+app/services/metrics.py:150:0: C0301: Line too long (103/100) (line-too-long)
+app/services/metrics.py:46:0: R0902: Too many instance attributes (22/7) (too-many-instance-attributes)
+app/services/metrics.py:74:4: C0415: Import outside toplevel (json) (import-outside-toplevel)
+app/services/metrics.py:87:0: R0914: Too many local variables (34/15) (too-many-locals)
+app/services/metrics.py:6:0: W0611: Unused Optional imported from typing (unused-import)
+************* Module app.services.COLUMN_CONSTS
+app/services/COLUMN_CONSTS.py:91:0: C0304: Final newline missing (missing-final-newline)
+app/services/COLUMN_CONSTS.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+app/services/COLUMN_CONSTS.py:1:0: C0103: Module name "COLUMN_CONSTS" doesn't conform to snake_case naming style (invalid-name)
+************* Module app.services.api_field_map
+app/services/api_field_map.py:78:20: C0303: Trailing whitespace (trailing-whitespace)
+************* Module app.services.comparison
+app/services/comparison.py:26:0: R0913: Too many arguments (6/5) (too-many-arguments)
+app/services/comparison.py:26:0: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+app/services/comparison.py:62:0: R0913: Too many arguments (7/5) (too-many-arguments)
+app/services/comparison.py:62:0: R0917: Too many positional arguments (7/5) (too-many-positional-arguments)
+app/services/comparison.py:62:0: R0914: Too many local variables (21/15) (too-many-locals)
+************* Module app.services.wb_api
+app/services/wb_api.py:14:0: C0115: Missing class docstring (missing-class-docstring)
+app/services/wb_api.py:68:12: R1737: Use 'yield from' directly instead of yielding each element one by one (use-yield-from)
+app/services/wb_api.py:18:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+app/services/wb_api.py:1:0: R0801: Similar lines in 2 files
+==app.routers.costs:[24:31]
+==app.routers.reports:[42:49]
+    try:
+        db.commit()
+    except IntegrityError:
+        #Уже есть отчёт за этот период.
+        db.rollback()
+        raise HTTPException(
+            status.HTTP_400_BAD_REQUEST, (duplicate-code)
+
+------------------------------------------------------------------
+Your code has been rated at 8.94/10 (previous run: 8.94/10, +0.00)
+
